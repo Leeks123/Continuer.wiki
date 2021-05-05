@@ -1,0 +1,2 @@
+- ~~signOut~~ (not deployed)
+- 메시지 작성 시 2번 이상의 엔터 무시됨
